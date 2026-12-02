@@ -4,7 +4,7 @@ import Hero from "./components/Hero.jsx"
 import Categories from "./components/Categories.jsx"
 import ProductGrid from "./components/ProductGrid.jsx"
 import ProductModal from "./components/ProductModal.jsx"
-import Features from "./components/Features.jsx"
+
 import Footer from "./components/Footer.jsx"
 import CartDrawer from "./components/CartDrawer.jsx"
 import useLocalStorage from "./hooks/useLocalStorage.js"
@@ -66,7 +66,6 @@ export default function App() {
       />
       <main>
         <Hero />
-
         <Categories active={category} onSelect={setCategory} />
         <ProductGrid
           products={visible}
